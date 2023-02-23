@@ -11,7 +11,7 @@ Category theory is the study of structures (sets) and how similar and different 
 
     - ```h(x) = g(f(x))```
             
-    or
+         or
     - ```h = f o g```
 
   If the composition h does not exist, then what we were considering was not a category. In every category, morphisms must compose.
