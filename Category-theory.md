@@ -25,7 +25,8 @@ Category theory is the study of structures (sets) and how similar and different 
 
 
 # Functors
-A functor is a function from one category to another and that satisfies certain properties (see the properties below).
+A functor is a function from one category to another and that satisfies certain properties (see the properties below). `Some`, `List`, `Option` are some examples of functors
+
 
 ## Properties
 Consider a function F from category C1 to category C2.
@@ -42,6 +43,16 @@ const lengths = strings.map(item => item.length);
 
 ## Simpler definition of a Functor
 A functor could have been called Mappable because it is simply a trait with a map method defined. When you see functor, think has a map method.
+
+- They always have a map function.
+
+- They can always be composed.
+
+```
+val listOfOptions = List(Some(8), None, Some(2))
+```
+
+
 
 
 
