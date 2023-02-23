@@ -40,6 +40,9 @@ const lengths = strings.map(item => item.length);
 
 - F(f o g) = F(f) o F(g) whenever the morphism domains and codomains of f and g line up (The **codomain** is the set of all possible values which can come out as a result but the range is the set of values which actually comes out.)
 
+## Simpler definition of a Functor
+A functor could have been called Mappable because it is simply a trait with a map method defined. When you see functor, think has a map method.
+
 
 
 
