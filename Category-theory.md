@@ -17,8 +17,6 @@ If the composition h does not exist, then what we were considering was not a cat
 
     - ```f o idA = f```
 
-and
-
     - ```idB o g = g```
 
 
