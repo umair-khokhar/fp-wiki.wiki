@@ -11,7 +11,7 @@ Category theory is the study of structures (sets) and how similar and different 
 
     - ```h(x) = g(f(x))```
 
-If the composition h does not exist, then what we were considering was not a category. In every category, morphisms must compose.
+  If the composition h does not exist, then what we were considering was not a category. In every category, morphisms must compose.
 
 - There is one other property morphisms must have in order to have a category: for each object A in the category, there must exist a morphism idA: A → A with the property that for any morphism f: A → B and morphism g: A → B in the category, we have:
 
