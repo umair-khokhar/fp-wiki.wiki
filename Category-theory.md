@@ -46,7 +46,7 @@ A functor could have been called Mappable because it is simply a trait with a ma
 
 - They always have a map function.
 
-- They can always be composed.
+- They can always be composed. For example
 
 ```
 val listOfOptions = List(Some(8), None, Some(2))
