@@ -26,7 +26,19 @@ Category theory is the study of structures (sets) and how similar and different 
 
 # Functors
 A functor is a function from one category to another and that satisfies certain properties (see the properties below).
-## 
+
+## Properties
+Consider a function F from category C1 to category C2.
+- F takes objects in C1 to objects in C2. (Just like List takes String to List[String].)
+
+- F takes morphisms in C1 to morphisms in C2. This is trickier. Consider that the functor `List` takes a morphism `length` of `String` and spits an `Int`. The functor basically maps all `List[String]` (all `String` in a List) to `List[Int]` (A `List` with all `Int`).
+
+```
+const strings = ['abc', 'def', 'ijh'];
+const lengths = strings.map(item => item.length);
+```
+
+- F(f o g) = F(f) o F(g) whenever the morphism domains and codomains of f and g line up (The **codomain** is the set of all possible values which can come out as a result but the range is the set of values which actually comes out.)
 
 
 
