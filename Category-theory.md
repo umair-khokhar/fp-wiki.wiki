@@ -65,6 +65,9 @@ a + (b + c) = (a + b) + c
 ## What are monoids?
 If a semigroup has an identity element, which means an element e in the semigroup with the property that: e * x = x * e = x for all elements x in the semigroup, the semigroup is called a monoid.
 
+### Example
+Let `M` be the set of all nonnegative whole numbers. Along with the operation addition, this is a semigroup. But notice that 0 is in the set M. We know that if we add 0 to any nonnegative whole number on the left or right, you get the original whole number back.
+
 
 
 
