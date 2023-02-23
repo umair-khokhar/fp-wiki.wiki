@@ -72,6 +72,18 @@ If a semigroup has an identity element, which means an element e in the semigrou
 Let `M` be the set of all nonnegative whole numbers. Along with the operation addition, this is a semigroup. But notice that 0 is in the set M. We know that if we add 0 to any nonnegative whole number on the left or right, you get the original whole number back.
 
 
+# Monads
+## Endomorphism
+An endomorphism is a morphism from a category C to itself.
+
+## Natural transformations
+Let’s say we start with category C. Then we take all functors from C to C (remember, functors from the category to itself are called endofunctors). We make a new category `End(C)` whose objects are all those endofunctors from C to C. The morphisms that exist between those endofunctors are natural transformations in category C.
+
+
+## What are monads?
+The trick is to bring in the concept of monoid again. Pick any endomorphism M in `End(C)`. It turns out that M can be given the structure of a monoid. So we have a monoid (M, *, e) in the category End(C). We have a monoid in the category of endofunctors. This is a monad.
+
+
 
 
 
