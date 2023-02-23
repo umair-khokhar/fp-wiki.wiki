@@ -5,6 +5,6 @@ Category theory is the study of structures (sets) and how similar and different 
 - In category theory, objects can be anything: sets, numbers, matrices, just to name a few.
 -  A morphism can be defined only in the context of two objects from the category. Let us suppose that A and B are objects from a category C. Then a morphism is an arrow from A to B.
 
-```f: A -> B```
+      - ```f: A -> B```
 
 
