@@ -81,7 +81,7 @@ Let’s say we start with category C. Then we take all functors from C to C (rem
 
 
 ## What are monads?
-The trick is to bring in the concept of monoid again. Pick any endomorphism M in `End(C)`. It turns out that M can be given the structure of a monoid. So we have a monoid (M, *, e) in the category End(C). We have a monoid in the category of endofunctors. This is a monad.
+The trick is to bring in the concept of monoid again. Pick any endomorphism M in `End(C)`. It turns out that M can be given the structure of a monoid. So we have a monoid `(M, *, e)` in the category `End(C)`. We have a monoid in the category of endofunctors. This is a monad.
 
 
 
