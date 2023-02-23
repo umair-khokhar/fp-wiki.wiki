@@ -59,7 +59,7 @@ Functors from the category to itself are endofunctors.
 
 # Monoids
 ## Semigroups
-A semigroup is a set with an associative operation on it. Associative property is where the grouping change produces the same result as long order is same e.g.
+A semigroup is a set with an associative operation on it. Associative property is where the grouping change produces the same result as long as order is same e.g.
 
 ```
 a + (b + c) = (a + b) + c
