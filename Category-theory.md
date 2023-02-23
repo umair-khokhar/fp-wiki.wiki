@@ -9,7 +9,7 @@ Category theory is the study of structures (sets) and how similar and different 
 
 - The morphisms must compose. For example, suppose f: A → B is a morphism, and g: B → C is a morphism. Since we are in a category, there must exist a morphism h from A to C satisfying:
 
-h(x) = g(f(x))
+    - ```h(x) = g(f(x))```
 
 If the composition h does not exist, then what we were considering was not a category. In every category, morphisms must compose.
 
