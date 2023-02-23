@@ -55,10 +55,16 @@ val listOfOptions = List(Some(8), None, Some(2))
 
 # Monoids
 ## Semigroups
-A semigroup is a set with an associative operation on it. 
+A semigroup is a set with an associative operation on it. Associative property is where the grouping change produces the same result as long order is same e.g.
+
+```
+a + (b + c) = (a + b) + c
+```
+
 
 ## What are monoids?
 If a semigroup has an identity element, which means an element e in the semigroup with the property that: e * x = x * e = x for all elements x in the semigroup, the semigroup is called a monoid.
+
 
 
 
