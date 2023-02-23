@@ -52,6 +52,9 @@ A functor could have been called Mappable because it is simply a trait with a ma
 val listOfOptions = List(Some(8), None, Some(2))
 ```
 
+### Endofunctors
+Functors from the category to itself are endofunctors.
+
 
 # Monoids
 ## Semigroups
