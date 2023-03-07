@@ -7,7 +7,7 @@ In case no shared, mutated state is not possible, then the best next thing is en
 
 > The actor model in computer science is a mathematical model of concurrent computation that treats actor as the universal primitive of concurrent computation. In response to a message it receives, an actor can: make local decisions, create more actors, send more messages, and determine how to respond to the next message received. Actors may modify their own private state, but can only affect each other indirectly through messaging (removing the need for lock-based synchronization).
 
-
+## Properties of actors
 - Actors communicate through immutable messages, which are processed in sequential order.
 >  It is a viable alternative to methods when creating an object-oriented language, though methods are far more popular.
 - Actors tend to represent cross-cutting concerns like Logging and Security rather than OOP objects like User and Message.
