@@ -9,6 +9,7 @@ In case no shared, mutated state is not possible, then the best next thing is en
 
 
 - Actors communicate through immutable messages, which are processed in sequential order.
+>  It is a viable alternative to methods when creating an object-oriented language, though methods are far more popular.
 - Actors tend to represent cross-cutting concerns like Logging and Security rather than OOP objects like User and Message.
 
 > Since the messages are immutable and the messages are processed one at a time, there is no possibility of corrupted, mutable, shared state.
