@@ -10,7 +10,10 @@ In case no shared, mutated state is not possible, then the best next thing is en
 ## Properties of actors
 - Actors communicate through immutable messages, which are processed in sequential order.
 >  It is a viable alternative to methods when creating an object-oriented language, though methods are far more popular.
+- In response to a message it receives, an actor can: make local decisions, create more actors, send more messages, and determine how to respond to the next message received.
 - Actors tend to represent cross-cutting concerns like Logging and Security rather than OOP objects like User and Message.
+- Actors may modify their own private state, but can only affect each other indirectly through messaging (removing the need for lock-based synchronization).
+
 
 > Since the messages are immutable and the messages are processed one at a time, there is no possibility of corrupted, mutable, shared state.
 
