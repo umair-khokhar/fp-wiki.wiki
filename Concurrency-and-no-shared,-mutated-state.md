@@ -27,6 +27,9 @@ The general approach to using actors is to consider what you are modeling from t
 A stream, generally, is a potentially infinite, sequential container for data. With a stream, in a functional program, we have a memory area, objects coming into the stream, and objects leaving the stream.
 > Instead of mutating state, we can think of later objects as being a later evolutional stage of a previous object without any notion of time.
 
+Components of a stream
+_A source, a flow, and a sink._
+
 
 
 
