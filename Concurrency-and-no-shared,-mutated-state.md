@@ -32,7 +32,8 @@ A stream, generally, is a potentially infinite, sequential container for data. W
 1. Flow
 1. Sink
 
-
+## Idea of streams as immutable
+If we have a stream through which objects Xt flow at time t. All Xt's makes up X. So at time t X is not changing. It’s not that Xt changes into Xt+1 but rather Xt and Xt+1 and every other Xt all exist at the same time to form X. When we look at it this way, we can see X as an unchanging object that exists all at once. _Its all matter of perspective, or how we conceive streams._
 
 
 
