@@ -1,5 +1,13 @@
+# Topological spaces
+Topological spaces are spaces whose properties remain the same regardless of the transformation you apply to them (without tearing or gluing). They help us understand the fundamental properties and structure of spaces and the similarities or differences between them.
+
+# Algebraic Topology
+Algebraic topology is an application of algebra to solve topological problems and vice versa. It can help identify the solution to a complex problem by reducing it to the fundamental structure of the spaces involved.
+
 # Category theory
-Category theory is the study of structures (sets) and how similar and different they are. The categories have objects and morphisms
+Category theory is the study of structures (sets) and how similar and different they are. The categories have objects and morphisms.
+
+Category theory is part of **algebraic topology**.
 
 # Properties of categories
 - A category is a set of objects.
