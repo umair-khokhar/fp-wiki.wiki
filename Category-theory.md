@@ -93,7 +93,12 @@ Let’s say we start with category C. Then we take all endofunctors from C to C 
 The trick is to bring in the concept of monoid again. Pick any endomorphism (or endofunctor) M in `End(C)`. It turns out that M can be given the structure of a monoid. So we have a monoid `(M, *, e)` in the category `End(C)`. We have a monoid in the category of endofunctors. This is a monad.
 
 #### Simple definition
+**What are Monads?**
+Monads are a design pattern (or abstraction) in functional programming used to encapsulate values within a computational context, allowing for the safe and sequential application of functions to these values. Monads deal with issues like handling side effects, managing asynchronous operations, and chaining operations in a safe and predictable way.
+
 There is a much simpler way of looking at monads. We just need two methods: `flatMap` and `unit`.
+
+
 
 
 
